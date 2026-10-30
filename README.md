@@ -1,84 +1,77 @@
 # Tina Chen
 
-**MSBA Candidate at Georgetown University | Business Analytics | Decision Intelligence | Financial Modeling | AI Automation**
+**MSBA Candidate at Georgetown University | Business Analytics | Financial Modeling | Decision Intelligence | AI Automation**
 
-I build evidence-driven analytics tools that connect business problems, structured data, and quantitative methods to support better decisions.
-
-My work spans financial modeling, geopolitical risk, event-driven analytics, scenario analysis, and decision-support applications. I focus on translating complex research and analytical frameworks into reproducible workflows and practical tools.
-
-## Areas of Interest
-
-- **Business & Financial Analytics** — Financial modeling, sensitivity analysis, and decision support
-- **Decision Intelligence** — Scenario evaluation, structured evidence, and human-centered decision workflows
-- **Data Analytics & Engineering** — Python, reproducible pipelines, and analytical applications
-- **AI & Workflow Automation** — Research automation and AI-assisted analytical workflows
-- **Geopolitical & Economic Risk** — Political economy, event studies, and strategic uncertainty
+I build evidence-driven analytics tools that combine quantitative analysis, financial modeling, and structured data to support business decisions. My projects span real estate investment, supply chain analytics, geopolitical risk, and strategic intelligence, with an emphasis on transparent assumptions and practical decision-support applications.
 
 ## Featured Projects
 
-### PropertyIQ | Real Estate Investment Analytics & Decision Support
+### PropertyIQ | Real Estate Investment Analytics
 
-**[View Repository](https://github.com/nanabb333/PropertyIQ)**
+[View Repository](https://github.com/nanabb333/PropertyIQ)
 
-A Python-based real estate analytics application that combines property-level financial modeling, scenario analysis, forecasting exploration, and structured decision review.
+A Python and Streamlit application for evaluating real estate investments and alternative property strategies.
 
-- Evaluates cash flow, investment returns, and alternative hold, rent, and sell strategies.
-- Explores sensitivity to financial and operating assumptions.
-- Provides six interactive Streamlit workflows for financial analysis and decision support.
+- Models cash flow, investment returns, and hold, rent, or sell scenarios.
+- Supports sensitivity analysis through six interactive workflows.
 - Includes a synthetic-data public edition validated by **94 automated tests**.
 
-**Skills:** Python · Streamlit · Financial Modeling · Scenario Analysis · Software Testing
+**Skills:** Python · Streamlit · Financial Modeling · Scenario Analysis
+
+### Supply Chain Decision Intelligence
+
+[Private Repository](https://github.com/nanabb333/supply_chain_decision_intelligence)
+
+An independent analytics project connecting retail demand forecasting with inventory-policy decisions.
+
+- Evaluated forecasting approaches across **30,490 product-store time series**.
+- Simulated three replenishment policies across **128 product-store series**, examining hypothetical service–cost tradeoffs.
+- Developed scenario analyses and a five-view Streamlit dashboard.
+
+**Skills:** Python · SQL · DuckDB · Forecasting · Inventory Simulation
 
 ### Taiwan Geopolitical Risk Event Study Engine
 
-**[View Repository](https://github.com/nanabb333/Taiwan_Geopolitical_Risk_Project)**
+[View Repository](https://github.com/nanabb333/Taiwan_Geopolitical_Risk_Project)
 
-An analytics pipeline for organizing geopolitical events and evaluating historical financial market reactions.
+An analytical pipeline for organizing geopolitical events and examining historical financial market reactions.
 
-**Demonstrates:** Event-study methodology, reproducible analytics, data processing, and research automation.
+**Skills:** Event Studies · Python · Data Processing · Research Automation
 
 ### Geopolitical Scenario Intelligence Engine
 
-**[View Repository](https://github.com/nanabb333/geopolitical_scenario_intelligence_engine)**
+[View Repository](https://github.com/nanabb333/geopolitical_scenario_intelligence_engine)
 
-A scenario intelligence system using structured historical analogs to support geopolitical risk assessment.
+A decision-support system using structured historical comparisons and scenario analysis to examine geopolitical uncertainty.
 
-**Demonstrates:** Scenario design, historical comparison, evidence organization, and decision-support workflows.
+**Skills:** Scenario Analysis · Historical Research · Evidence Evaluation
 
 ### Corporate Event Intelligence Engine
 
-**[View Repository](https://github.com/nanabb333/corporate_event_intelligence_engine)**
+[View Repository](https://github.com/nanabb333/corporate_event_intelligence_engine)
 
-A business analytics project focused on transforming corporate events into structured intelligence and decision-support outputs.
+An analytics project that organizes corporate events into structured evidence and decision-support outputs.
 
-**Demonstrates:** Business event analysis, workflow automation, structured evidence, and analytics product development.
+**Skills:** Business Analytics · Event Analysis · Workflow Automation
 
 ### Opportunity Under Geopolitical Competition
 
-**[View Repository](https://github.com/nanabb333/opportunity_under_geopolitical_competition)**
+[View Repository](https://github.com/nanabb333/opportunity_under_geopolitical_competition)
 
-A research project examining how geopolitical competition creates strategic opportunities for firms and industries.
+Research examining how geopolitical competition creates strategic opportunities for firms and industries.
 
-**Demonstrates:** Political economy research, strategic analysis, event selection, and evidence-based reasoning.
+**Skills:** Political Economy · Strategic Research · Evidence-Based Analysis
 
-## Portfolio Approach
+## Technical Skills
 
-My projects connect five complementary capabilities:
+**Programming & Data:** Python · R · SQL · DuckDB · Pandas
 
-**Research → Data Engineering → Quantitative Analysis → Decision-Support Applications → Workflow Automation**
+**Analytics & Modeling:** Financial Modeling · Regression · Forecasting · Scenario & Sensitivity Analysis · Event Studies
 
-Across different domains, I focus on:
+**Applications & Tools:** Streamlit · Tableau · Excel · GitHub · AI-Assisted Development
 
-1. Defining a meaningful business or research problem.
-2. Developing structured, reproducible analytical methods.
-3. Evaluating uncertainty through scenarios and sensitivity analysis.
-4. Building tools that make analytical findings easier to explore and review.
-5. Maintaining transparency about assumptions, evidence, and limitations.
+## About Me
 
-## Current Focus
+I am pursuing a **Master of Science in Business Analytics at Georgetown University's McDonough School of Business**, with an undergraduate background in International Studies from American University.
 
-Currently pursuing a **Master of Science in Business Analytics at Georgetown University's McDonough School of Business**.
-
-I am particularly interested in opportunities involving business analytics, economic consulting, financial analytics, strategic intelligence, and analytics product development.
-
-My goal is to build analytical systems that are not only technically sound but also useful for real-world business decisions.
+I am interested in opportunities in **business analytics, economic consulting, financial analytics, and decision intelligence**, where I can apply quantitative methods to real-world business problems.
